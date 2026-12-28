@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alimahmoud8888g-spec.github.io/millionaire-online/sitemap.xml
